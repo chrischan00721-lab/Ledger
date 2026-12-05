@@ -1,0 +1,2448 @@
+<!DOCTYPE html>
+<html lang="zh-HK"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwOTA2NzEyMzI1ODU4MDg0NjAwMiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzE5YjM5OTlmMjBhMDVhZjRfODg5N2U1M2ZfZXhwZW5zZV90cmFja2VyLmh0bWwtNDY5In0sImV4cCI6MTc5NjUwMTgxNiwiaWF0IjoxNzk2NDk4MjE2LCJhbGciOiJSUzI1NiJ9.nTVHjXcdcVlWgfFxRraqEIq3dlHMaGqzBbMccR83PGmC1N3xbY3CiuZogxDdkdY3sWhlgd_q9Wv2yUv0Ake5psj0DXcs6Q-CEHeRm1S6KSH3OpyTxwB1oGYc_zP9gDVeEobSrb7FWyHjRamzFEii4P_kfC4k4xTJagCedrYiFA9BYIpv1U2hIkpSqAMGVC-gt0Zneec7jzDiJyuAHVCyxHg2pnL89WzU6xRrweSqjk5iyUSXH-ngrLwwTP9QkjI4r1QaTQzyOyrcYpGjq2SyU4uGJAUBzA2_ZgX0YEdwFKqY9xkPluEJFuvRk91aWpa0Twd17pZIJnouqjyDefoa2g","c_19b3999f20a05af4_8897e53f_expense_tracker.html-469")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="記賬管家">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#4f46e5">
+  <link id="pwa-icon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%234f46e5'/%3E%3Crect x='24' y='36' width='80' height='56' rx='12' fill='none' stroke='white' stroke-width='8'/%3E%3Cpath d='M76 58h28v12H76a6 6 0 0 1 0-12z' fill='white'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%234f46e5'/%3E%3Crect x='24' y='36' width='80' height='56' rx='12' fill='none' stroke='white' stroke-width='8'/%3E%3Cpath d='M76 58h28v12H76a6 6 0 0 1 0-12z' fill='white'/%3E%3C/svg%3E">
+  <link id="pwa-manifest" rel="manifest" href="blob:https://4k2rducer3dvyhmcc37tfs8docdr157allbbteiqb0dkwyr53v-h1033611866.scf.usercontent.goog/08ef756d-fb7a-4bf5-9dfd-b12942dc8d1b">
+  <title>記賬管家 | ExpenseBook</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans TC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    * {
+      -webkit-tap-highlight-color: transparent;
+    }
+    .pb-safe {
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.inset-x-0{left:0px;right:0px}.bottom-0{bottom:0px}.bottom-5{bottom:1.25rem}.left-3{left:0.75rem}.left-3\.5{left:0.875rem}.right-5{right:1.25rem}.top-0{top:0px}.top-1\/2{top:50%}.z-30{z-index:30}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-2\.5{margin-top:0.625rem}.mt-0\.5{margin-top:0.125rem}.block{display:block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-3{height:0.75rem}.h-3\.5{height:0.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-64{height:16rem}.h-8{height:2rem}.h-9{height:2.25rem}.h-full{height:100%}.max-h-\[460px\]{max-height:460px}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-3{width:0.75rem}.w-3\.5{width:0.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-8{width:2rem}.w-9{width:2.25rem}.w-full{width:100%}.min-w-0{min-width:0px}.min-w-\[84px\]{min-width:84px}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.translate-y-4{--tw-translate-y:1rem;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-x-2{column-gap:0.5rem}.gap-y-0\.5{row-gap:0.125rem}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.divide-y > :not([hidden]) ~ :not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px * calc(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px * var(--tw-divide-y-reverse))}.divide-slate-100 > :not([hidden]) ~ :not([hidden]){--tw-divide-opacity:1;border-color:rgb(241 245 249 / var(--tw-divide-opacity, 1))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-md{border-radius:0.375rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-indigo-200\/70{border-color:rgb(199 210 254 / 0.7)}.border-slate-100{--tw-border-opacity:1;border-color:rgb(241 245 249 / var(--tw-border-opacity, 1))}.border-slate-200{--tw-border-opacity:1;border-color:rgb(226 232 240 / var(--tw-border-opacity, 1))}.border-slate-200\/60{border-color:rgb(226 232 240 / 0.6)}.border-slate-200\/80{border-color:rgb(226 232 240 / 0.8)}.border-indigo-600{--tw-border-opacity:1;border-color:rgb(79 70 229 / var(--tw-border-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-indigo-50{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.bg-indigo-600{--tw-bg-opacity:1;background-color:rgb(79 70 229 / var(--tw-bg-opacity, 1))}.bg-rose-50{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.bg-rose-600{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.bg-slate-100{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.bg-slate-50{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.bg-slate-900{--tw-bg-opacity:1;background-color:rgb(15 23 42 / var(--tw-bg-opacity, 1))}.bg-slate-900\/40{background-color:rgb(15 23 42 / 0.4)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-white\/90{background-color:rgb(255 255 255 / 0.9)}.bg-white\/95{background-color:rgb(255 255 255 / 0.95)}.bg-indigo-50\/70{background-color:rgb(238 242 255 / 0.7)}.p-0\.5{padding:0.125rem}.p-1{padding:0.25rem}.p-1\.5{padding:0.375rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-2{padding:0.5rem}.px-1{padding-left:0.25rem;padding-right:0.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-3\.5{padding-top:0.875rem;padding-bottom:0.875rem}.pb-24{padding-bottom:6rem}.pl-12{padding-left:3rem}.pl-9{padding-left:2.25rem}.pr-3{padding-right:0.75rem}.pr-4{padding-right:1rem}.pt-1{padding-top:0.25rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-relaxed{line-height:1.625}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.text-emerald-400{--tw-text-opacity:1;color:rgb(52 211 153 / var(--tw-text-opacity, 1))}.text-emerald-600{--tw-text-opacity:1;color:rgb(5 150 105 / var(--tw-text-opacity, 1))}.text-indigo-600{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.text-indigo-700{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.text-rose-600{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184 / var(--tw-text-opacity, 1))}.text-slate-500{--tw-text-opacity:1;color:rgb(100 116 139 / var(--tw-text-opacity, 1))}.text-slate-600{--tw-text-opacity:1;color:rgb(71 85 105 / var(--tw-text-opacity, 1))}.text-slate-700{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.text-slate-800{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.text-slate-900{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.opacity-0{opacity:0}.opacity-40{opacity:0.4}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.ring-1{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-indigo-600{--tw-ring-opacity:1;--tw-ring-color:rgb(79 70 229 / var(--tw-ring-opacity, 1))}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.duration-300{transition-duration:300ms}.selection\:bg-indigo-100 *::selection{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.selection\:text-indigo-900 *::selection{--tw-text-opacity:1;color:rgb(49 46 129 / var(--tw-text-opacity, 1))}.selection\:bg-indigo-100::selection{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.selection\:text-indigo-900::selection{--tw-text-opacity:1;color:rgb(49 46 129 / var(--tw-text-opacity, 1))}.hover\:border-slate-300:hover{--tw-border-opacity:1;border-color:rgb(203 213 225 / var(--tw-border-opacity, 1))}.hover\:bg-indigo-100:hover{--tw-bg-opacity:1;background-color:rgb(224 231 255 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-50:hover{--tw-bg-opacity:1;background-color:rgb(238 242 255 / var(--tw-bg-opacity, 1))}.hover\:bg-indigo-700:hover{--tw-bg-opacity:1;background-color:rgb(67 56 202 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-50:hover{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-700:hover{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-100:hover{--tw-bg-opacity:1;background-color:rgb(241 245 249 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-200:hover{--tw-bg-opacity:1;background-color:rgb(226 232 240 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50:hover{--tw-bg-opacity:1;background-color:rgb(248 250 252 / var(--tw-bg-opacity, 1))}.hover\:bg-white:hover{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.hover\:bg-slate-50\/80:hover{background-color:rgb(248 250 252 / 0.8)}.hover\:text-indigo-700:hover{--tw-text-opacity:1;color:rgb(67 56 202 / var(--tw-text-opacity, 1))}.hover\:text-rose-700:hover{--tw-text-opacity:1;color:rgb(190 18 60 / var(--tw-text-opacity, 1))}.hover\:text-slate-700:hover{--tw-text-opacity:1;color:rgb(51 65 85 / var(--tw-text-opacity, 1))}.hover\:text-slate-800:hover{--tw-text-opacity:1;color:rgb(30 41 59 / var(--tw-text-opacity, 1))}.hover\:text-slate-900:hover{--tw-text-opacity:1;color:rgb(15 23 42 / var(--tw-text-opacity, 1))}.hover\:text-indigo-600:hover{--tw-text-opacity:1;color:rgb(79 70 229 / var(--tw-text-opacity, 1))}.hover\:text-rose-600:hover{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.focus\:border-indigo-500:focus{--tw-border-opacity:1;border-color:rgb(99 102 241 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-indigo-500\/20:focus{--tw-ring-color:rgb(99 102 241 / 0.2)}.active\:scale-\[0\.99\]:active{--tw-scale-x:0.99;--tw-scale-y:0.99;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@media (min-width: 640px){.sm\:inline{display:inline}.sm\:flex{display:flex}.sm\:hidden{display:none}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:gap-4{gap:1rem}.sm\:gap-3{gap:0.75rem}.sm\:p-5{padding:1.25rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:px-5{padding-left:1.25rem;padding-right:1.25rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:col-span-4{grid-column:span 4 / span 4}.lg\:col-span-8{grid-column:span 8 / span 8}.lg\:block{display:block}.lg\:grid{display:grid}.lg\:hidden{display:none}.lg\:grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}.lg\:pb-8{padding-bottom:2rem}}@media (min-width: 1280px){.xl\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}</style></head>
+<body class="min-h-screen antialiased selection:bg-indigo-100 selection:text-indigo-900">
+  <!-- Top Navigation Bar -->
+  <header class="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center shadow-sm shrink-0">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="wallet" class="lucide lucide-wallet w-5 h-5"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg>
+        </div>
+        <div class="truncate">
+          <h1 id="app-title" class="text-base sm:text-lg font-bold tracking-tight text-slate-900 truncate">記賬管家</h1>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="flex items-center gap-2 shrink-0">
+        <!-- Month Picker -->
+        <div class="flex items-center bg-slate-100 rounded-lg p-0.5 border border-slate-200/60">
+          <button id="prev-month-btn" type="button" class="p-1.5 rounded-md text-slate-600 hover:text-slate-900 hover:bg-white transition" aria-label="Previous Month">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-left" class="lucide lucide-chevron-left w-4 h-4"><path d="m15 18-6-6 6-6"></path></svg>
+          </button>
+          <span id="current-month-label" class="px-2 text-xs sm:text-sm font-semibold text-slate-700 tabular-nums min-w-[84px] text-center">2026年12月</span>
+          <button id="next-month-btn" type="button" class="p-1.5 rounded-md text-slate-600 hover:text-slate-900 hover:bg-white transition" aria-label="Next Month">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right" class="lucide lucide-chevron-right w-4 h-4"><path d="m9 18 6-6-6-6"></path></svg>
+          </button>
+        </div>
+
+        <!-- Language Toggle -->
+        <button id="lang-toggle-btn" type="button" class="px-2.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium bg-slate-100 hover:bg-slate-200 text-slate-700 border border-slate-200/60 transition flex items-center gap-1.5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="languages" class="lucide lucide-languages w-4 h-4 text-indigo-600"><path d="m5 8 6 6"></path><path d="m4 14 6-6 2-3"></path><path d="M2 5h12"></path><path d="M7 2h1"></path><path d="m22 22-5-10-5 10"></path><path d="M14 18h6"></path></svg>
+          <span id="lang-toggle-text">EN</span>
+        </button>
+
+        <!-- Install PWA Guide -->
+        <button id="install-pwa-btn" type="button" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-indigo-700 bg-indigo-50 hover:bg-indigo-100 border border-indigo-200/70 transition">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="smartphone" class="lucide lucide-smartphone w-4 h-4"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>
+          <span id="install-btn-text" class="hidden sm:inline">安裝 App</span>
+        </button>
+
+        <!-- Export CSV -->
+        <button id="export-csv-btn" type="button" class="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm font-medium text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 transition shadow-xs">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" class="lucide lucide-download w-4 h-4 text-slate-500"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+          <span id="export-btn-text">匯出 CSV</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 pb-24 lg:pb-8 space-y-6">
+    <!-- KPI Summary Cards -->
+    <section id="sec-overview" class="mobile-tab-panel grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4" data-mobile-tab="overview">
+      <!-- Net Balance -->
+      <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-xs">
+        <div class="flex items-center justify-between mb-2">
+          <span id="kpi-balance-label" class="text-xs font-medium text-slate-500 uppercase tracking-wider">本月結餘</span>
+          <span class="w-8 h-8 rounded-lg bg-indigo-50 text-indigo-600 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="scale" class="lucide lucide-scale w-4 h-4"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"></path><path d="M7 21h10"></path><path d="M12 3v18"></path><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"></path></svg>
+          </span>
+        </div>
+        <div id="kpi-balance-value" class="text-2xl font-bold tabular-nums text-slate-900">HK$5,884.50</div>
+        <p id="kpi-balance-sub" class="text-xs text-slate-500 mt-1">收支相抵淨額</p>
+      </div>
+
+      <!-- Income -->
+      <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-xs">
+        <div class="flex items-center justify-between mb-2">
+          <span id="kpi-income-label" class="text-xs font-medium text-slate-500 uppercase tracking-wider">本月收入</span>
+          <span class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trending-up" class="lucide lucide-trending-up w-4 h-4"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline><polyline points="16 7 22 7 22 13"></polyline></svg>
+          </span>
+        </div>
+        <div id="kpi-income-value" class="text-2xl font-bold text-emerald-600 tabular-nums">HK$6,500.00</div>
+        <p id="kpi-income-count" class="text-xs text-slate-500 mt-1">1 筆收入</p>
+      </div>
+
+      <!-- Expenses -->
+      <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-xs">
+        <div class="flex items-center justify-between mb-2">
+          <span id="kpi-expense-label" class="text-xs font-medium text-slate-500 uppercase tracking-wider">本月支出</span>
+          <span class="w-8 h-8 rounded-lg bg-rose-50 text-rose-600 flex items-center justify-center">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trending-down" class="lucide lucide-trending-down w-4 h-4"><polyline points="22 17 13.5 8.5 8.5 13.5 2 7"></polyline><polyline points="16 17 22 17 22 11"></polyline></svg>
+          </span>
+        </div>
+        <div id="kpi-expense-value" class="text-2xl font-bold text-rose-600 tabular-nums">HK$615.50</div>
+        <p id="kpi-expense-count" class="text-xs text-slate-500 mt-1">5 筆支出</p>
+      </div>
+
+      <!-- Budget -->
+      <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-xs">
+        <div class="flex items-center justify-between mb-2">
+          <span id="kpi-budget-label" class="text-xs font-medium text-slate-500 uppercase tracking-wider">本月預算</span>
+          <button id="edit-budget-btn" type="button" class="text-xs font-medium text-indigo-600 hover:text-indigo-700 flex items-center gap-1 px-2 py-0.5 rounded-md hover:bg-indigo-50 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pencil" class="lucide lucide-pencil w-3 h-3"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path><path d="m15 5 4 4"></path></svg>
+            <span id="edit-budget-text">設定</span>
+          </button>
+        </div>
+        <div class="flex items-baseline justify-between gap-2">
+          <div id="kpi-budget-value" class="text-2xl font-bold text-slate-900 tabular-nums">HK$6,000</div>
+          <span id="kpi-budget-pct" class="text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 tabular-nums">10%</span>
+        </div>
+        <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden mt-2.5">
+          <div id="kpi-budget-bar" class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width: 10%;"></div>
+        </div>
+        <p id="kpi-budget-remain" class="text-xs text-slate-500 mt-1.5 tabular-nums">剩餘 HK$5,384.50</p>
+      </div>
+    </section>
+
+    <!-- Main Grid: Form + Charts & Transactions -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <!-- Left Column: Quick Add / Edit Transaction Form -->
+      <section id="sec-add" class="mobile-tab-panel hidden lg:block lg:col-span-4 bg-white rounded-2xl p-5 border border-slate-200/80 shadow-xs" data-mobile-tab="add">
+        <div class="flex items-center justify-between mb-4">
+          <h2 id="form-heading" class="text-base font-bold text-slate-900">記一筆</h2>
+          <button id="cancel-edit-btn" type="button" class="hidden text-xs font-medium text-slate-500 hover:text-slate-800 px-2 py-1 rounded-md hover:bg-slate-100 transition">取消編輯</button>
+        </div>
+
+        <form id="tx-form" class="space-y-4">
+          <!-- Type Segmented Control -->
+          <div class="grid grid-cols-2 gap-1.5 p-1 bg-slate-100 rounded-xl">
+            <button type="button" id="type-expense-btn" data-type="expense" class="py-2 rounded-lg text-sm font-semibold transition bg-white text-rose-600 shadow-xs">支出</button>
+            <button type="button" id="type-income-btn" data-type="income" class="py-2 rounded-lg text-sm font-semibold transition text-slate-600 hover:text-slate-900">收入</button>
+          </div>
+
+          <!-- Amount -->
+          <div>
+            <label for="tx-amount" id="label-amount" class="block text-xs font-medium text-slate-600 mb-1.5">金額 (HK$)</label>
+            <div class="relative">
+              <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 font-semibold text-sm">HK$</span>
+              <input id="tx-amount" type="number" step="0.01" min="0.01" required="" placeholder="0.00" class="w-full pl-12 pr-4 py-2.5 rounded-xl border border-slate-200 text-lg font-bold tabular-nums text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition">
+            </div>
+          </div>
+
+          <!-- Category Grid -->
+          <div>
+            <label id="label-category" class="block text-xs font-medium text-slate-600 mb-1.5">分類</label>
+            <div id="category-grid" class="grid grid-cols-4 gap-2">
+            <button type="button" data-cat="food" class="cat-chip flex flex-col items-center justify-center p-2 rounded-xl border text-center transition border-indigo-600 bg-indigo-50/70 text-indigo-700 ring-1 ring-indigo-600">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="utensils" class="lucide lucide-utensils w-4 h-4 mb-1" style="color: #4f46e5"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg>
+              <span class="text-[11px] font-medium leading-tight truncate w-full">飲食</span>
+            </button>
+          
+            <button type="button" data-cat="transport" class="cat-chip flex flex-col items-center justify-center p-2 rounded-xl border text-center transition border-slate-200 hover:border-slate-300 text-slate-600 hover:bg-slate-50">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="train-front" class="lucide lucide-train-front w-4 h-4 mb-1" style="color: #3b82f6"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"></path><path d="m9 15-1-1"></path><path d="m15 15 1-1"></path><path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"></path><path d="m8 19-2 3"></path><path d="m16 19 2 3"></path></svg>
+              <span class="text-[11px] font-medium leading-tight truncate w-full">交通</span>
+            </button>
+          
+            <button type="button" data-cat="shopping" class="cat-chip flex flex-col items-center justify-center p-2 rounded-xl border text-center transition border-slate-200 hover:border-slate-300 text-slate-600 hover:bg-slate-50">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="shopping-bag" class="lucide lucide-shopping-bag w-4 h-4 mb-1" style="color: #ec4899"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path><path d="M3 6h18"></path><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+              <span class="text-[11px] font-medium leading-tight truncate w-full">購物</span>
+            </button>
+          
+            <button type="button" data-cat="entertainment" class="cat-chip flex flex-col items-center justify-center p-2 rounded-xl border text-center transition border-slate-200 hover:border-slate-300 text-slate-600 hover:bg-slate-50">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="gamepad-2" class="lucide lucide-gamepad-2 w-4 h-4 mb-1" style="color: #8b5cf6"><line x1="6" x2="10" y1="11" y2="11"></line><line x1="8" x2="8" y1="9" y2="13"></line><line x1="15" x2="15.01" y1="12" y2="12"></line><line x1="18" x2="18.01" y1="10" y2="10"></line><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"></path></svg>
+              <span class="text-[11px] font-medium leading-tight truncate w-full">娛樂</span>
+            </button>
+          
+            <button type="button" data-cat="utilities" class="cat-chip flex flex-col items-center justify-center p-2 rounded-xl border text-center transition border-slate-200 hover:border-slate-300 text-slate-600 hover:bg-slate-50">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zap" class="lucide lucide-zap w-4 h-4 mb-1" style="color: #eab308"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg>
+              <span class="text-[11px] font-medium leading-tight truncate w-full">水電煤</span>
+            </button>
+          
+            <button type="button" data-cat="health" class="cat-chip flex flex-col items-center justify-center p-2 rounded-xl border text-center transition border-slate-200 hover:border-slate-300 text-slate-600 hover:bg-slate-50">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="heart-pulse" class="lucide lucide-heart-pulse w-4 h-4 mb-1" style="color: #10b981"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"></path></svg>
+              <span class="text-[11px] font-medium leading-tight truncate w-full">醫療</span>
+            </button>
+          
+            <button type="button" data-cat="education" class="cat-chip flex flex-col items-center justify-center p-2 rounded-xl border text-center transition border-slate-200 hover:border-slate-300 text-slate-600 hover:bg-slate-50">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="book-open" class="lucide lucide-book-open w-4 h-4 mb-1" style="color: #06b6d4"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg>
+              <span class="text-[11px] font-medium leading-tight truncate w-full">進修</span>
+            </button>
+          
+            <button type="button" data-cat="other_exp" class="cat-chip flex flex-col items-center justify-center p-2 rounded-xl border text-center transition border-slate-200 hover:border-slate-300 text-slate-600 hover:bg-slate-50">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="more-horizontal" class="lucide lucide-more-horizontal w-4 h-4 mb-1" style="color: #64748b"><circle cx="12" cy="12" r="1"></circle><circle cx="19" cy="12" r="1"></circle><circle cx="5" cy="12" r="1"></circle></svg>
+              <span class="text-[11px] font-medium leading-tight truncate w-full">其他</span>
+            </button>
+          </div>
+          </div>
+
+          <!-- Payment Method & Date -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-3">
+            <div>
+              <label for="tx-payment" id="label-payment" class="block text-xs font-medium text-slate-600 mb-1.5">付款方式</label>
+              <select id="tx-payment" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm text-slate-800 bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition"><option value="octopus">八達通</option><option value="payme">PayMe</option><option value="fps">轉數快 FPS</option><option value="alipayhk">AlipayHK</option><option value="credit_card">信用卡</option><option value="cash">現金</option></select>
+            </div>
+            <div>
+              <label for="tx-date" id="label-date" class="block text-xs font-medium text-slate-600 mb-1.5">日期</label>
+              <input id="tx-date" type="date" required="" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm text-slate-800 bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition">
+            </div>
+          </div>
+
+          <!-- Note -->
+          <div>
+            <label for="tx-note" id="label-note" class="block text-xs font-medium text-slate-600 mb-1.5">備註</label>
+            <input id="tx-note" type="text" maxlength="60" placeholder="例如：茶餐廳午餐、搭地鐵..." class="w-full px-3.5 py-2 rounded-xl border border-slate-200 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition">
+          </div>
+
+          <!-- Submit -->
+          <button type="submit" id="submit-tx-btn" class="w-full py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 active:scale-[0.99] text-white font-semibold text-sm shadow-sm transition flex items-center justify-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="plus-circle" class="lucide lucide-plus-circle w-4 h-4"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path><path d="M12 8v8"></path></svg>
+            <span id="submit-tx-text">儲存紀錄</span>
+          </button>
+        </form>
+      </section>
+
+      <!-- Right Column: Charts + Transactions -->
+      <div class="lg:col-span-8 space-y-6">
+        <!-- Charts Row -->
+        <section id="sec-charts" class="mobile-tab-panel hidden lg:grid grid-cols-1 md:grid-cols-2 gap-4" data-mobile-tab="charts">
+          <!-- Category Breakdown -->
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-xs">
+            <div class="flex items-center justify-between mb-3">
+              <h3 id="chart-cat-title" class="text-sm font-bold text-slate-900">支出分類佔比</h3>
+              <span id="chart-cat-total" class="text-xs font-semibold text-slate-500 tabular-nums">HK$615.50</span>
+            </div>
+            <div class="relative h-64">
+              <canvas id="category-chart" height="0" width="0" style="display: block; box-sizing: border-box; height: 0px; width: 0px;"></canvas>
+              <div id="category-chart-empty" class="hidden absolute inset-0 flex flex-col items-center justify-center text-slate-400 text-xs">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pie-chart" class="lucide lucide-pie-chart w-8 h-8 mb-1.5 opacity-40"><path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z"></path><path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path></svg>
+                <span class="empty-chart-text">本月暫無支出數據</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Daily Trend -->
+          <div class="bg-white rounded-2xl p-5 border border-slate-200/80 shadow-xs">
+            <div class="flex items-center justify-between mb-3">
+              <h3 id="chart-trend-title" class="text-sm font-bold text-slate-900">每日收支趨勢</h3>
+              <span id="chart-trend-sub" class="text-xs text-slate-500">收入 vs 支出</span>
+            </div>
+            <div class="relative h-64">
+              <canvas id="trend-chart" height="0" width="0" style="display: block; box-sizing: border-box; height: 0px; width: 0px;"></canvas>
+              <div id="trend-chart-empty" class="hidden absolute inset-0 flex flex-col items-center justify-center text-slate-400 text-xs">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="bar-chart-3" class="lucide lucide-bar-chart-3 w-8 h-8 mb-1.5 opacity-40"><path d="M3 3v16a2 2 0 0 0 2 2h16"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>
+                <span class="empty-chart-text">本月暫無收支紀錄</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Transaction History -->
+        <section id="sec-history" class="mobile-tab-panel hidden lg:block bg-white rounded-2xl border border-slate-200/80 shadow-xs overflow-hidden" data-mobile-tab="history">
+          <!-- Toolbar -->
+          <div class="p-4 sm:p-5 border-b border-slate-100 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <h3 id="history-title" class="text-base font-bold text-slate-900">收支明細</h3>
+                <span id="history-count-badge" class="text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 tabular-nums">6 筆</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <button id="export-csv-mobile-btn" type="button" class="sm:hidden flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 transition">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" class="lucide lucide-download w-3.5 h-3.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+                  <span>CSV</span>
+                </button>
+                <button id="clear-all-btn" type="button" class="text-xs font-medium text-rose-600 hover:text-rose-700 hover:bg-rose-50 px-2.5 py-1.5 rounded-lg transition flex items-center gap-1">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trash-2" class="lucide lucide-trash-2 w-3.5 h-3.5"><path d="M3 6h18"></path><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path><line x1="10" x2="10" y1="11" y2="17"></line><line x1="14" x2="14" y1="11" y2="17"></line></svg>
+                  <span id="clear-all-text">清空紀錄</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Filters -->
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              <!-- Search -->
+              <div class="relative flex-1">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="search" class="lucide lucide-search w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+                <input id="filter-search" type="text" placeholder="搜尋備註、分類或付款方式..." class="w-full pl-9 pr-3 py-1.5 rounded-xl border border-slate-200 text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition">
+              </div>
+              <!-- Type Filter -->
+              <div class="flex items-center bg-slate-100 p-0.5 rounded-xl shrink-0">
+                <button type="button" data-filter-type="all" class="filter-type-btn px-3 py-1 rounded-lg text-xs font-semibold bg-white text-slate-900 shadow-xs transition">全部</button>
+                <button type="button" data-filter-type="expense" class="filter-type-btn px-3 py-1 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition">支出</button>
+                <button type="button" data-filter-type="income" class="filter-type-btn px-3 py-1 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition">收入</button>
+              </div>
+              <!-- Category Filter -->
+              <select id="filter-category" class="px-3 py-1.5 rounded-xl border border-slate-200 text-xs sm:text-sm text-slate-700 bg-white focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition"><option value="all">所有分類</option><option value="food">飲食</option><option value="transport">交通</option><option value="shopping">購物</option><option value="entertainment">娛樂</option><option value="utilities">水電煤</option><option value="health">醫療</option><option value="education">進修</option><option value="other_exp">其他</option><option value="salary">薪金</option><option value="parttime">兼職</option><option value="allowance">津貼</option><option value="other_inc">其他</option></select>
+            </div>
+          </div>
+
+          <!-- List Container -->
+          <div id="tx-list" class="divide-y divide-slate-100 max-h-[460px] overflow-y-auto">
+            <div class="px-4 sm:px-5 py-3.5 flex items-center justify-between gap-3 hover:bg-slate-50/80 transition group">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background-color: #eab30815; color: #eab308">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="zap" class="lucide lucide-zap w-5 h-5"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg>
+                </div>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <p class="text-sm font-semibold text-slate-900 truncate">電話月費 / Mobile Plan</p>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-slate-500 mt-0.5">
+                    <span>水電煤</span>
+                    <span>•</span>
+                    <span>AlipayHK</span>
+                    <span>•</span>
+                    <span class="tabular-nums">2026-12-06</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                <span class="text-sm sm:text-base font-bold tabular-nums text-rose-600">-HK$168.00</span>
+                <div class="flex items-center gap-1">
+                  <button type="button" data-edit-id="tx_6" class="p-1.5 rounded-lg text-slate-400 hover:text-indigo-600 hover:bg-indigo-50 transition" title="Edit">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pencil" class="lucide lucide-pencil w-4 h-4"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path><path d="m15 5 4 4"></path></svg>
+                  </button>
+                  <button type="button" data-del-id="tx_6" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition" title="Delete">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trash-2" class="lucide lucide-trash-2 w-4 h-4"><path d="M3 6h18"></path><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path><line x1="10" x2="10" y1="11" y2="17"></line><line x1="14" x2="14" y1="11" y2="17"></line></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          
+            <div class="px-4 sm:px-5 py-3.5 flex items-center justify-between gap-3 hover:bg-slate-50/80 transition group">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background-color: #8b5cf615; color: #8b5cf6">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="gamepad-2" class="lucide lucide-gamepad-2 w-5 h-5"><line x1="6" x2="10" y1="11" y2="11"></line><line x1="8" x2="8" y1="9" y2="13"></line><line x1="15" x2="15.01" y1="12" y2="12"></line><line x1="18" x2="18.01" y1="10" y2="10"></line><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"></path></svg>
+                </div>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <p class="text-sm font-semibold text-slate-900 truncate">戲飛 / Movie Ticket</p>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-slate-500 mt-0.5">
+                    <span>娛樂</span>
+                    <span>•</span>
+                    <span>信用卡</span>
+                    <span>•</span>
+                    <span class="tabular-nums">2026-12-05</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                <span class="text-sm sm:text-base font-bold tabular-nums text-rose-600">-HK$120.00</span>
+                <div class="flex items-center gap-1">
+                  <button type="button" data-edit-id="tx_5" class="p-1.5 rounded-lg text-slate-400 hover:text-indigo-600 hover:bg-indigo-50 transition" title="Edit">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pencil" class="lucide lucide-pencil w-4 h-4"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path><path d="m15 5 4 4"></path></svg>
+                  </button>
+                  <button type="button" data-del-id="tx_5" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition" title="Delete">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trash-2" class="lucide lucide-trash-2 w-4 h-4"><path d="M3 6h18"></path><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path><line x1="10" x2="10" y1="11" y2="17"></line><line x1="14" x2="14" y1="11" y2="17"></line></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          
+            <div class="px-4 sm:px-5 py-3.5 flex items-center justify-between gap-3 hover:bg-slate-50/80 transition group">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background-color: #ec489915; color: #ec4899">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="shopping-bag" class="lucide lucide-shopping-bag w-5 h-5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path><path d="M3 6h18"></path><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                </div>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <p class="text-sm font-semibold text-slate-900 truncate">超市日用品 / Groceries</p>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-slate-500 mt-0.5">
+                    <span>購物</span>
+                    <span>•</span>
+                    <span>PayMe</span>
+                    <span>•</span>
+                    <span class="tabular-nums">2026-12-04</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                <span class="text-sm sm:text-base font-bold tabular-nums text-rose-600">-HK$245.00</span>
+                <div class="flex items-center gap-1">
+                  <button type="button" data-edit-id="tx_4" class="p-1.5 rounded-lg text-slate-400 hover:text-indigo-600 hover:bg-indigo-50 transition" title="Edit">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pencil" class="lucide lucide-pencil w-4 h-4"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path><path d="m15 5 4 4"></path></svg>
+                  </button>
+                  <button type="button" data-del-id="tx_4" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition" title="Delete">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trash-2" class="lucide lucide-trash-2 w-4 h-4"><path d="M3 6h18"></path><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path><line x1="10" x2="10" y1="11" y2="17"></line><line x1="14" x2="14" y1="11" y2="17"></line></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          
+            <div class="px-4 sm:px-5 py-3.5 flex items-center justify-between gap-3 hover:bg-slate-50/80 transition group">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background-color: #3b82f615; color: #3b82f6">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="train-front" class="lucide lucide-train-front w-5 h-5"><path d="M8 3.1V7a4 4 0 0 0 8 0V3.1"></path><path d="m9 15-1-1"></path><path d="m15 15 1-1"></path><path d="M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z"></path><path d="m8 19-2 3"></path><path d="m16 19 2 3"></path></svg>
+                </div>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <p class="text-sm font-semibold text-slate-900 truncate">港鐵車費 / MTR Fare</p>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-slate-500 mt-0.5">
+                    <span>交通</span>
+                    <span>•</span>
+                    <span>八達通</span>
+                    <span>•</span>
+                    <span class="tabular-nums">2026-12-03</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                <span class="text-sm sm:text-base font-bold tabular-nums text-rose-600">-HK$28.50</span>
+                <div class="flex items-center gap-1">
+                  <button type="button" data-edit-id="tx_3" class="p-1.5 rounded-lg text-slate-400 hover:text-indigo-600 hover:bg-indigo-50 transition" title="Edit">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pencil" class="lucide lucide-pencil w-4 h-4"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path><path d="m15 5 4 4"></path></svg>
+                  </button>
+                  <button type="button" data-del-id="tx_3" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition" title="Delete">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trash-2" class="lucide lucide-trash-2 w-4 h-4"><path d="M3 6h18"></path><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path><line x1="10" x2="10" y1="11" y2="17"></line><line x1="14" x2="14" y1="11" y2="17"></line></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          
+            <div class="px-4 sm:px-5 py-3.5 flex items-center justify-between gap-3 hover:bg-slate-50/80 transition group">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background-color: #f9731615; color: #f97316">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="utensils" class="lucide lucide-utensils w-5 h-5"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg>
+                </div>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <p class="text-sm font-semibold text-slate-900 truncate">茶餐廳午餐 / Cafe Lunch</p>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-slate-500 mt-0.5">
+                    <span>飲食</span>
+                    <span>•</span>
+                    <span>八達通</span>
+                    <span>•</span>
+                    <span class="tabular-nums">2026-12-02</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                <span class="text-sm sm:text-base font-bold tabular-nums text-rose-600">-HK$54.00</span>
+                <div class="flex items-center gap-1">
+                  <button type="button" data-edit-id="tx_2" class="p-1.5 rounded-lg text-slate-400 hover:text-indigo-600 hover:bg-indigo-50 transition" title="Edit">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pencil" class="lucide lucide-pencil w-4 h-4"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path><path d="m15 5 4 4"></path></svg>
+                  </button>
+                  <button type="button" data-del-id="tx_2" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition" title="Delete">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trash-2" class="lucide lucide-trash-2 w-4 h-4"><path d="M3 6h18"></path><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path><line x1="10" x2="10" y1="11" y2="17"></line><line x1="14" x2="14" y1="11" y2="17"></line></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          
+            <div class="px-4 sm:px-5 py-3.5 flex items-center justify-between gap-3 hover:bg-slate-50/80 transition group">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background-color: #14b8a615; color: #14b8a6">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="clock" class="lucide lucide-clock w-5 h-5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <p class="text-sm font-semibold text-slate-900 truncate">兼職人工 / Part-time Pay</p>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-slate-500 mt-0.5">
+                    <span>兼職</span>
+                    <span>•</span>
+                    <span>轉數快 FPS</span>
+                    <span>•</span>
+                    <span class="tabular-nums">2026-12-01</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                <span class="text-sm sm:text-base font-bold tabular-nums text-emerald-600">+HK$6,500.00</span>
+                <div class="flex items-center gap-1">
+                  <button type="button" data-edit-id="tx_1" class="p-1.5 rounded-lg text-slate-400 hover:text-indigo-600 hover:bg-indigo-50 transition" title="Edit">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pencil" class="lucide lucide-pencil w-4 h-4"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"></path><path d="m15 5 4 4"></path></svg>
+                  </button>
+                  <button type="button" data-del-id="tx_1" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition" title="Delete">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="trash-2" class="lucide lucide-trash-2 w-4 h-4"><path d="M3 6h18"></path><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"></path><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"></path><line x1="10" x2="10" y1="11" y2="17"></line><line x1="14" x2="14" y1="11" y2="17"></line></svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Budget Modal -->
+  <div id="budget-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/40 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-xl border border-slate-200">
+      <h3 id="budget-modal-title" class="text-base font-bold text-slate-900 mb-1">設定每月支出預算</h3>
+      <p id="budget-modal-desc" class="text-xs text-slate-500 mb-4">當支出接近或超過預算時，系統會自動提醒。</p>
+      <form id="budget-form" class="space-y-4">
+        <div class="relative">
+          <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 font-semibold text-sm">HK$</span>
+          <input id="budget-input" type="number" step="1" min="1" required="" class="w-full pl-12 pr-4 py-2.5 rounded-xl border border-slate-200 text-lg font-bold tabular-nums text-slate-900 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500">
+        </div>
+        <div class="flex justify-end gap-2">
+          <button type="button" id="budget-cancel-btn" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100 transition">取消</button>
+          <button type="submit" id="budget-save-btn" class="px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 hover:bg-indigo-700 text-white transition">儲存</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Confirm Clear Modal -->
+  <div id="confirm-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/40 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-xl border border-slate-200">
+      <div class="w-10 h-10 rounded-full bg-rose-50 text-rose-600 flex items-center justify-center mb-3">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="alert-triangle" class="lucide lucide-alert-triangle w-5 h-5"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"></path><path d="M12 9v4"></path><path d="M12 17h.01"></path></svg>
+      </div>
+      <h3 id="confirm-modal-title" class="text-base font-bold text-slate-900 mb-1">確定要清空所有紀錄？</h3>
+      <p id="confirm-modal-desc" class="text-xs text-slate-500 mb-5">此操作將會刪除全部收支紀錄，無法復原。</p>
+      <div class="flex justify-end gap-2">
+        <button type="button" id="confirm-cancel-btn" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100 transition">取消</button>
+        <button type="button" id="confirm-ok-btn" class="px-4 py-2 rounded-xl text-sm font-semibold bg-rose-600 hover:bg-rose-700 text-white transition">確定清空</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation Bar (App Shell) -->
+  <nav id="mobile-bottom-nav" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200/80 pb-safe">
+    <div class="grid grid-cols-4 h-16 max-w-md mx-auto">
+      <button type="button" data-tab="overview" class="mobile-nav-btn flex flex-col items-center justify-center gap-1 text-indigo-600 font-semibold transition">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="layout-dashboard" class="lucide lucide-layout-dashboard w-5 h-5"><rect width="7" height="9" x="3" y="3" rx="1"></rect><rect width="7" height="5" x="14" y="3" rx="1"></rect><rect width="7" height="9" x="14" y="12" rx="1"></rect><rect width="7" height="5" x="3" y="16" rx="1"></rect></svg>
+        <span id="nav-overview-text" class="text-[11px]">總覽</span>
+      </button>
+      <button type="button" data-tab="add" class="mobile-nav-btn flex flex-col items-center justify-center gap-1 text-slate-500 hover:text-slate-800 font-medium transition">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="plus-circle" class="lucide lucide-plus-circle w-5 h-5"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path><path d="M12 8v8"></path></svg>
+        <span id="nav-add-text" class="text-[11px]">記一筆</span>
+      </button>
+      <button type="button" data-tab="history" class="mobile-nav-btn flex flex-col items-center justify-center gap-1 text-slate-500 hover:text-slate-800 font-medium transition">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="list-ordered" class="lucide lucide-list-ordered w-5 h-5"><path d="M10 12h11"></path><path d="M10 18h11"></path><path d="M10 6h11"></path><path d="M4 10h2"></path><path d="M4 6h1v4"></path><path d="M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"></path></svg>
+        <span id="nav-history-text" class="text-[11px]">明細</span>
+      </button>
+      <button type="button" data-tab="charts" class="mobile-nav-btn flex flex-col items-center justify-center gap-1 text-slate-500 hover:text-slate-800 font-medium transition">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="pie-chart" class="lucide lucide-pie-chart w-5 h-5"><path d="M21 12c.552 0 1.005-.449.95-.998a10 10 0 0 0-8.953-8.951c-.55-.055-.998.398-.998.95v8a1 1 0 0 0 1 1z"></path><path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path></svg>
+        <span id="nav-charts-text" class="text-[11px]">圖表</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Install PWA Guide Modal -->
+  <div id="pwa-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/40 backdrop-blur-xs">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl border border-slate-200 space-y-4">
+      <div class="flex items-start justify-between gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-indigo-600 text-white flex items-center justify-center shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="smartphone" class="lucide lucide-smartphone w-5 h-5"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg>
+          </div>
+          <div>
+            <h3 id="pwa-modal-title" class="text-base font-bold text-slate-900">安裝成手機 App (PWA)</h3>
+            <p id="pwa-modal-sub" class="text-xs text-slate-500">加到主畫面，好似原生 App 咁全螢幕使用</p>
+          </div>
+        </div>
+        <button type="button" id="pwa-close-x" class="p-1 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-slate-100 transition">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-4 h-4"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+        </button>
+      </div>
+
+      <div class="space-y-2.5 text-xs text-slate-600 bg-slate-50 rounded-xl p-3.5 border border-slate-200/60">
+        <p id="pwa-step-1" class="leading-relaxed">1. 部署網頁：點擊下方「下載 App 檔案」儲存 HTML，再免費上傳至 GitHub Pages、Netlify Drop 或 Vercel。</p>
+        <p id="pwa-step-2" class="leading-relaxed">2. iPhone (Safari)：打開網址後，點下方「分享」按鈕 → 揀「加入主畫面」。</p>
+        <p id="pwa-step-3" class="leading-relaxed">3. Android (Chrome)：打開網址後，點右上角選單 → 揀「加到主畫面」或「安裝應用程式」。</p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row justify-end gap-2 pt-1">
+        <button type="button" id="pwa-download-html-btn" class="px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 hover:bg-indigo-700 text-white transition flex items-center justify-center gap-1.5">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" class="lucide lucide-download w-4 h-4"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+          <span id="pwa-download-text">下載 App 檔案 (.html)</span>
+        </button>
+        <button type="button" id="pwa-close-btn" class="px-4 py-2 rounded-xl text-sm font-medium text-slate-600 hover:bg-slate-100 transition">關閉</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="pointer-events-none fixed bottom-5 right-5 z-50 translate-y-4 opacity-0 transition-all duration-200 bg-slate-900 text-white text-xs sm:text-sm font-medium px-4 py-2.5 rounded-xl shadow-lg flex items-center gap-2">
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check-circle-2" class="lucide lucide-check-circle-2 w-4 h-4 text-emerald-400"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
+    <span id="toast-msg">已儲存</span>
+  </div>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = 'expensebook_hk_v1';
+
+      const CATEGORIES = {
+        expense: [
+          { id: 'food', icon: 'utensils', color: '#f97316', zh: '飲食', en: 'Dining' },
+          { id: 'transport', icon: 'train-front', color: '#3b82f6', zh: '交通', en: 'Transit' },
+          { id: 'shopping', icon: 'shopping-bag', color: '#ec4899', zh: '購物', en: 'Shopping' },
+          { id: 'entertainment', icon: 'gamepad-2', color: '#8b5cf6', zh: '娛樂', en: 'Fun' },
+          { id: 'utilities', icon: 'zap', color: '#eab308', zh: '水電煤', en: 'Utilities' },
+          { id: 'health', icon: 'heart-pulse', color: '#10b981', zh: '醫療', en: 'Health' },
+          { id: 'education', icon: 'book-open', color: '#06b6d4', zh: '進修', en: 'Study' },
+          { id: 'other_exp', icon: 'more-horizontal', color: '#64748b', zh: '其他', en: 'Other' }
+        ],
+        income: [
+          { id: 'salary', icon: 'briefcase', color: '#10b981', zh: '薪金', en: 'Salary' },
+          { id: 'parttime', icon: 'clock', color: '#14b8a6', zh: '兼職', en: 'Part-time' },
+          { id: 'allowance', icon: 'gift', color: '#6366f1', zh: '津貼', en: 'Allowance' },
+          { id: 'other_inc', icon: 'coins', color: '#84cc16', zh: '其他', en: 'Other' }
+        ]
+      };
+
+      const PAYMENT_METHODS = [
+        { id: 'octopus', zh: '八達通', en: 'Octopus' },
+        { id: 'payme', zh: 'PayMe', en: 'PayMe' },
+        { id: 'fps', zh: '轉數快 FPS', en: 'FPS' },
+        { id: 'alipayhk', zh: 'AlipayHK', en: 'AlipayHK' },
+        { id: 'credit_card', zh: '信用卡', en: 'Credit Card' },
+        { id: 'cash', zh: '現金', en: 'Cash' }
+      ];
+
+      const I18N = {
+        zh: {
+          appTitle: '記賬管家',
+          langToggle: 'EN',
+          exportCsv: '匯出 CSV',
+          balanceLabel: '本月結餘',
+          balanceSub: '收支相抵淨額',
+          incomeLabel: '本月收入',
+          expenseLabel: '本月支出',
+          budgetLabel: '本月預算',
+          editBudget: '設定',
+          remainPrefix: '剩餘 ',
+          overPrefix: '超出 ',
+          formAdd: '記一筆',
+          formEdit: '編輯紀錄',
+          cancelEdit: '取消編輯',
+          expense: '支出',
+          income: '收入',
+          amountLabel: '金額 (HK$)',
+          categoryLabel: '分類',
+          paymentLabel: '付款方式',
+          dateLabel: '日期',
+          noteLabel: '備註',
+          notePlaceholder: '例如：茶餐廳午餐、搭地鐵...',
+          saveBtn: '儲存紀錄',
+          updateBtn: '更新紀錄',
+          chartCatTitle: '支出分類佔比',
+          chartTrendTitle: '每日收支趨勢',
+          chartTrendSub: '收入 vs 支出',
+          emptyChartExpense: '本月暫無支出數據',
+          emptyChartTrend: '本月暫無收支紀錄',
+          historyTitle: '收支明細',
+          clearAll: '清空紀錄',
+          searchPlaceholder: '搜尋備註、分類或付款方式...',
+          filterAll: '全部',
+          allCategories: '所有分類',
+          noTransactions: '找不到符合條件的紀錄',
+          noTransactionsHint: '試下用左邊表單記低第一筆開支或收入！',
+          budgetModalTitle: '設定每月支出預算',
+          budgetModalDesc: '當支出接近或超過預算時，系統會自動提醒。',
+          cancel: '取消',
+          save: '儲存',
+          confirmModalTitle: '確定要清空所有紀錄？',
+          confirmModalDesc: '此操作將會刪除全部收支紀錄，無法復原。',
+          confirmOk: '確定清空',
+          toastAdded: '已新增紀錄',
+          toastUpdated: '已更新紀錄',
+          toastDeleted: '已刪除紀錄',
+          toastCleared: '已清空所有紀錄',
+          toastBudgetSaved: '已更新每月預算',
+          toastExported: '已匯出 CSV 檔案',
+          toastNoExport: '本月沒有可匯出的紀錄',
+          recordsSuffix: ' 筆',
+          incomeCountSuffix: ' 筆收入',
+          expenseCountSuffix: ' 筆支出',
+          installBtn: '安裝 App',
+          navOverview: '總覽',
+          navAdd: '記一筆',
+          navHistory: '明細',
+          navCharts: '圖表',
+          pwaModalTitle: '安裝成手機 App (PWA)',
+          pwaModalSub: '加到主畫面，好似原生 App 咁全螢幕使用',
+          pwaStep1: '1. 部署網頁：點擊下方「下載 App 檔案」儲存 HTML，再免費上傳至 GitHub Pages、Netlify Drop 或 Vercel。',
+          pwaStep2: '2. iPhone (Safari)：打開網址後，點下方「分享」按鈕 → 揀「加入主畫面」。',
+          pwaStep3: '3. Android (Chrome)：打開網址後，點右上角選單 → 揀「加到主畫面」或「安裝應用程式」。',
+          pwaDownloadBtn: '下載 App 檔案 (.html)',
+          pwaCloseBtn: '關閉',
+          toastHtmlDownloaded: '已下載 expense_tracker.html'
+        },
+        en: {
+          appTitle: 'ExpenseBook',
+          langToggle: '繁中',
+          exportCsv: 'Export CSV',
+          balanceLabel: 'Net Balance',
+          balanceSub: 'Income minus expenses',
+          incomeLabel: 'Monthly Income',
+          expenseLabel: 'Monthly Expenses',
+          budgetLabel: 'Monthly Budget',
+          editBudget: 'Edit',
+          remainPrefix: 'Left: ',
+          overPrefix: 'Over: ',
+          formAdd: 'Add Transaction',
+          formEdit: 'Edit Transaction',
+          cancelEdit: 'Cancel',
+          expense: 'Expense',
+          income: 'Income',
+          amountLabel: 'Amount (HK$)',
+          categoryLabel: 'Category',
+          paymentLabel: 'Payment Method',
+          dateLabel: 'Date',
+          noteLabel: 'Note',
+          notePlaceholder: 'e.g. Lunch, MTR ride, groceries...',
+          saveBtn: 'Save Record',
+          updateBtn: 'Update Record',
+          chartCatTitle: 'Expense Breakdown',
+          chartTrendTitle: 'Daily Cash Flow',
+          chartTrendSub: 'Income vs Expense',
+          emptyChartExpense: 'No expenses this month',
+          emptyChartTrend: 'No transactions this month',
+          historyTitle: 'Transactions',
+          clearAll: 'Clear All',
+          searchPlaceholder: 'Search notes, category or method...',
+          filterAll: 'All',
+          allCategories: 'All Categories',
+          noTransactions: 'No matching transactions',
+          noTransactionsHint: 'Use the form to log your first income or expense!',
+          budgetModalTitle: 'Set Monthly Budget',
+          budgetModalDesc: 'Get visual alerts when spending approaches or exceeds your limit.',
+          cancel: 'Cancel',
+          save: 'Save',
+          confirmModalTitle: 'Clear all transactions?',
+          confirmModalDesc: 'This will permanently remove all saved records.',
+          confirmOk: 'Clear All',
+          toastAdded: 'Transaction added',
+          toastUpdated: 'Transaction updated',
+          toastDeleted: 'Transaction deleted',
+          toastCleared: 'All transactions cleared',
+          toastBudgetSaved: 'Monthly budget updated',
+          toastExported: 'CSV exported',
+          toastNoExport: 'No transactions to export this month',
+          recordsSuffix: ' items',
+          incomeCountSuffix: ' income',
+          expenseCountSuffix: ' expenses',
+          installBtn: 'Install App',
+          navOverview: 'Overview',
+          navAdd: 'Add',
+          navHistory: 'History',
+          navCharts: 'Charts',
+          pwaModalTitle: 'Install as Mobile App (PWA)',
+          pwaModalSub: 'Add to your home screen for a full-screen app experience',
+          pwaStep1: '1. Host the file: Click "Download App File" below, then upload it free to GitHub Pages, Netlify Drop, or Vercel.',
+          pwaStep2: '2. iPhone (Safari): Open your link, tap Share → "Add to Home Screen".',
+          pwaStep3: '3. Android (Chrome): Open your link, tap menu → "Add to Home Screen" or "Install app".',
+          pwaDownloadBtn: 'Download App File (.html)',
+          pwaCloseBtn: 'Close',
+          toastHtmlDownloaded: 'Downloaded expense_tracker.html'
+        }
+      };
+
+      const DEFAULT_TRANSACTIONS = [
+        { id: 'tx_1', type: 'income', amount: 6500, category: 'parttime', paymentMethod: 'fps', note: '兼職人工 / Part-time Pay', date: '2026-12-01' },
+        { id: 'tx_2', type: 'expense', amount: 54, category: 'food', paymentMethod: 'octopus', note: '茶餐廳午餐 / Cafe Lunch', date: '2026-12-02' },
+        { id: 'tx_3', type: 'expense', amount: 28.5, category: 'transport', paymentMethod: 'octopus', note: '港鐵車費 / MTR Fare', date: '2026-12-03' },
+        { id: 'tx_4', type: 'expense', amount: 245, category: 'shopping', paymentMethod: 'payme', note: '超市日用品 / Groceries', date: '2026-12-04' },
+        { id: 'tx_5', type: 'expense', amount: 120, category: 'entertainment', paymentMethod: 'credit_card', note: '戲飛 / Movie Ticket', date: '2026-12-05' },
+        { id: 'tx_6', type: 'expense', amount: 168, category: 'utilities', paymentMethod: 'alipayhk', note: '電話月費 / Mobile Plan', date: '2026-12-06' }
+      ];
+
+      let state = {
+        lang: 'zh',
+        month: '2026-12',
+        budget: 6000,
+        transactions: [],
+        formType: 'expense',
+        selectedCategory: 'food',
+        editingId: null,
+        filterType: 'all',
+        filterCategory: 'all',
+        searchQuery: '',
+        mobileTab: 'overview'
+      };
+
+      let categoryChart = null;
+      let trendChart = null;
+      let toastTimer = null;
+
+      // Load from localStorage safely
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const parsed = JSON.parse(raw);
+            if (Array.isArray(parsed.transactions)) state.transactions = parsed.transactions;
+            if (typeof parsed.budget === 'number' && parsed.budget > 0) state.budget = parsed.budget;
+            if (parsed.lang === 'zh' || parsed.lang === 'en') state.lang = parsed.lang;
+          } else {
+            state.transactions = [...DEFAULT_TRANSACTIONS];
+            saveState();
+          }
+        } catch (e) {
+          state.transactions = [...DEFAULT_TRANSACTIONS];
+        }
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            lang: state.lang,
+            budget: state.budget,
+            transactions: state.transactions
+          }));
+        } catch (e) {
+          // Ignore storage quota / sandbox restrictions
+        }
+      }
+
+      function formatCurrency(num) {
+        return 'HK$' + Number(num).toLocaleString('en-HK', {
+          minimumFractionDigits: 2,
+          maximumFractionDigits: 2
+        });
+      }
+
+      function formatMonthLabel(ym) {
+        const [y, m] = ym.split('-').map(Number);
+        if (state.lang === 'zh') {
+          return `${y}年${m}月`;
+        }
+        const date = new Date(y, m - 1, 1);
+        return date.toLocaleDateString('en-US', { month: 'short', year: 'numeric' });
+      }
+
+      function shiftMonth(ym, delta) {
+        const [y, m] = ym.split('-').map(Number);
+        const d = new Date(y, m - 1 + delta, 1);
+        const ny = d.getFullYear();
+        const nm = String(d.getMonth() + 1).padStart(2, '0');
+        return `${ny}-${nm}`;
+      }
+
+      function getCategoryMeta(id) {
+        const all = [...CATEGORIES.expense, ...CATEGORIES.income];
+        return all.find(c => c.id === id) || all[all.length - 1];
+      }
+
+      function getPaymentLabel(id) {
+        const pm = PAYMENT_METHODS.find(p => p.id === id);
+        return pm ? pm[state.lang] : id;
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        document.getElementById('toast-msg').textContent = msg;
+        toast.classList.remove('translate-y-4', 'opacity-0');
+        toast.classList.add('translate-y-0', 'opacity-100');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toast.classList.add('translate-y-4', 'opacity-0');
+          toast.classList.remove('translate-y-0', 'opacity-100');
+        }, 2400);
+      }
+
+      function renderStaticText() {
+        const t = I18N[state.lang];
+        document.documentElement.lang = state.lang === 'zh' ? 'zh-HK' : 'en';
+        document.getElementById('app-title').textContent = t.appTitle;
+        document.getElementById('lang-toggle-text').textContent = t.langToggle;
+        document.getElementById('export-btn-text').textContent = t.exportCsv;
+        document.getElementById('current-month-label').textContent = formatMonthLabel(state.month);
+
+        document.getElementById('kpi-balance-label').textContent = t.balanceLabel;
+        document.getElementById('kpi-balance-sub').textContent = t.balanceSub;
+        document.getElementById('kpi-income-label').textContent = t.incomeLabel;
+        document.getElementById('kpi-expense-label').textContent = t.expenseLabel;
+        document.getElementById('kpi-budget-label').textContent = t.budgetLabel;
+        document.getElementById('edit-budget-text').textContent = t.editBudget;
+
+        document.getElementById('form-heading').textContent = state.editingId ? t.formEdit : t.formAdd;
+        document.getElementById('cancel-edit-btn').textContent = t.cancelEdit;
+        document.getElementById('type-expense-btn').textContent = t.expense;
+        document.getElementById('type-income-btn').textContent = t.income;
+        document.getElementById('label-amount').textContent = t.amountLabel;
+        document.getElementById('label-category').textContent = t.categoryLabel;
+        document.getElementById('label-payment').textContent = t.paymentLabel;
+        document.getElementById('label-date').textContent = t.dateLabel;
+        document.getElementById('label-note').textContent = t.noteLabel;
+        document.getElementById('tx-note').placeholder = t.notePlaceholder;
+        document.getElementById('submit-tx-text').textContent = state.editingId ? t.updateBtn : t.saveBtn;
+
+        document.getElementById('chart-cat-title').textContent = t.chartCatTitle;
+        document.getElementById('chart-trend-title').textContent = t.chartTrendTitle;
+        document.getElementById('chart-trend-sub').textContent = t.chartTrendSub;
+        document.querySelector('#category-chart-empty .empty-chart-text').textContent = t.emptyChartExpense;
+        document.querySelector('#trend-chart-empty .empty-chart-text').textContent = t.emptyChartTrend;
+
+        document.getElementById('history-title').textContent = t.historyTitle;
+        document.getElementById('clear-all-text').textContent = t.clearAll;
+        document.getElementById('filter-search').placeholder = t.searchPlaceholder;
+
+        document.querySelectorAll('.filter-type-btn').forEach(btn => {
+          const ft = btn.dataset.filterType;
+          btn.textContent = ft === 'all' ? t.filterAll : (ft === 'expense' ? t.expense : t.income);
+        });
+
+        document.getElementById('budget-modal-title').textContent = t.budgetModalTitle;
+        document.getElementById('budget-modal-desc').textContent = t.budgetModalDesc;
+        document.getElementById('budget-cancel-btn').textContent = t.cancel;
+        document.getElementById('budget-save-btn').textContent = t.save;
+
+        document.getElementById('confirm-modal-title').textContent = t.confirmModalTitle;
+        document.getElementById('confirm-modal-desc').textContent = t.confirmModalDesc;
+        document.getElementById('confirm-cancel-btn').textContent = t.cancel;
+        document.getElementById('confirm-ok-btn').textContent = t.confirmOk;
+        document.getElementById('install-btn-text').textContent = t.installBtn;
+        document.getElementById('nav-overview-text').textContent = t.navOverview;
+        document.getElementById('nav-add-text').textContent = t.navAdd;
+        document.getElementById('nav-history-text').textContent = t.navHistory;
+        document.getElementById('nav-charts-text').textContent = t.navCharts;
+        document.getElementById('pwa-modal-title').textContent = t.pwaModalTitle;
+        document.getElementById('pwa-modal-sub').textContent = t.pwaModalSub;
+        document.getElementById('pwa-step-1').textContent = t.pwaStep1;
+        document.getElementById('pwa-step-2').textContent = t.pwaStep2;
+        document.getElementById('pwa-step-3').textContent = t.pwaStep3;
+        document.getElementById('pwa-download-text').textContent = t.pwaDownloadBtn;
+        document.getElementById('pwa-close-btn').textContent = t.pwaCloseBtn;
+      }
+
+      function renderFormControls() {
+        const expBtn = document.getElementById('type-expense-btn');
+        const incBtn = document.getElementById('type-income-btn');
+        if (state.formType === 'expense') {
+          expBtn.className = 'py-2 rounded-lg text-sm font-semibold transition bg-white text-rose-600 shadow-xs';
+          incBtn.className = 'py-2 rounded-lg text-sm font-semibold transition text-slate-600 hover:text-slate-900';
+        } else {
+          incBtn.className = 'py-2 rounded-lg text-sm font-semibold transition bg-white text-emerald-600 shadow-xs';
+          expBtn.className = 'py-2 rounded-lg text-sm font-semibold transition text-slate-600 hover:text-slate-900';
+        }
+
+        const cancelBtn = document.getElementById('cancel-edit-btn');
+        if (state.editingId) {
+          cancelBtn.classList.remove('hidden');
+        } else {
+          cancelBtn.classList.add('hidden');
+        }
+
+        // Category grid
+        const cats = CATEGORIES[state.formType];
+        if (!cats.some(c => c.id === state.selectedCategory)) {
+          state.selectedCategory = cats[0].id;
+        }
+        const grid = document.getElementById('category-grid');
+        grid.innerHTML = cats.map(c => {
+          const active = c.id === state.selectedCategory;
+          return `
+            <button type="button" data-cat="${c.id}"
+              class="cat-chip flex flex-col items-center justify-center p-2 rounded-xl border text-center transition ${
+                active
+                  ? 'border-indigo-600 bg-indigo-50/70 text-indigo-700 ring-1 ring-indigo-600'
+                  : 'border-slate-200 hover:border-slate-300 text-slate-600 hover:bg-slate-50'
+              }">
+              <i data-lucide="${c.icon}" class="w-4 h-4 mb-1" style="color: ${active ? '#4f46e5' : c.color}"></i>
+              <span class="text-[11px] font-medium leading-tight truncate w-full">${c[state.lang]}</span>
+            </button>
+          `;
+        }).join('');
+
+        // Payment select
+        const pmSelect = document.getElementById('tx-payment');
+        const currentPm = pmSelect.value || 'octopus';
+        pmSelect.innerHTML = PAYMENT_METHODS.map(pm =>
+          `<option value="${pm.id}">${pm[state.lang]}</option>`
+        ).join('');
+        pmSelect.value = PAYMENT_METHODS.some(p => p.id === currentPm) ? currentPm : 'octopus';
+
+        // Filter category select
+        const filterCatSelect = document.getElementById('filter-category');
+        const currentFilterCat = state.filterCategory;
+        const allCats = [...CATEGORIES.expense, ...CATEGORIES.income];
+        filterCatSelect.innerHTML = `<option value="all">${I18N[state.lang].allCategories}</option>` +
+          allCats.map(c => `<option value="${c.id}">${c[state.lang]}</option>`).join('');
+        filterCatSelect.value = currentFilterCat;
+
+        lucide.createIcons();
+      }
+
+      function getMonthTransactions() {
+        return state.transactions.filter(tx => tx.date.startsWith(state.month));
+      }
+
+      function renderKPIs(monthTxs) {
+        const t = I18N[state.lang];
+        const incomeTxs = monthTxs.filter(tx => tx.type === 'income');
+        const expenseTxs = monthTxs.filter(tx => tx.type === 'expense');
+
+        const totalIncome = incomeTxs.reduce((s, tx) => s + tx.amount, 0);
+        const totalExpense = expenseTxs.reduce((s, tx) => s + tx.amount, 0);
+        const balance = totalIncome - totalExpense;
+
+        const balEl = document.getElementById('kpi-balance-value');
+        balEl.textContent = (balance < 0 ? '-' : '') + formatCurrency(Math.abs(balance));
+        balEl.className = `text-2xl font-bold tabular-nums ${balance >= 0 ? 'text-slate-900' : 'text-rose-600'}`;
+
+        document.getElementById('kpi-income-value').textContent = formatCurrency(totalIncome);
+        document.getElementById('kpi-income-count').textContent = `${incomeTxs.length}${t.incomeCountSuffix}`;
+
+        document.getElementById('kpi-expense-value').textContent = formatCurrency(totalExpense);
+        document.getElementById('kpi-expense-count').textContent = `${expenseTxs.length}${t.expenseCountSuffix}`;
+
+        // Budget
+        document.getElementById('kpi-budget-value').textContent = 'HK$' + state.budget.toLocaleString('en-HK');
+        const pct = state.budget > 0 ? Math.round((totalExpense / state.budget) * 100) : 0;
+        const barWidth = Math.min(pct, 100);
+        const pctBadge = document.getElementById('kpi-budget-pct');
+        const barEl = document.getElementById('kpi-budget-bar');
+        const remainEl = document.getElementById('kpi-budget-remain');
+
+        pctBadge.textContent = `${pct}%`;
+        barEl.style.width = `${barWidth}%`;
+
+        if (pct >= 100) {
+          barEl.className = 'h-full bg-rose-500 rounded-full transition-all duration-300';
+          pctBadge.className = 'text-xs font-semibold px-2 py-0.5 rounded-full bg-rose-100 text-rose-700 tabular-nums';
+        } else if (pct >= 80) {
+          barEl.className = 'h-full bg-amber-500 rounded-full transition-all duration-300';
+          pctBadge.className = 'text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-100 text-amber-700 tabular-nums';
+        } else {
+          barEl.className = 'h-full bg-indigo-600 rounded-full transition-all duration-300';
+          pctBadge.className = 'text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-100 text-slate-700 tabular-nums';
+        }
+
+        const diff = state.budget - totalExpense;
+        if (diff >= 0) {
+          remainEl.textContent = t.remainPrefix + formatCurrency(diff);
+          remainEl.className = 'text-xs text-slate-500 mt-1.5 tabular-nums';
+        } else {
+          remainEl.textContent = t.overPrefix + formatCurrency(Math.abs(diff));
+          remainEl.className = 'text-xs text-rose-600 font-medium mt-1.5 tabular-nums';
+        }
+      }
+
+      function renderCharts(monthTxs) {
+        const expenseTxs = monthTxs.filter(tx => tx.type === 'expense');
+        const totalExpense = expenseTxs.reduce((s, tx) => s + tx.amount, 0);
+        document.getElementById('chart-cat-total').textContent = formatCurrency(totalExpense);
+
+        // 1. Category Doughnut Chart
+        const catEmpty = document.getElementById('category-chart-empty');
+        const catCanvas = document.getElementById('category-chart');
+        if (expenseTxs.length === 0) {
+          catEmpty.classList.remove('hidden');
+          catCanvas.classList.add('hidden');
+          if (categoryChart) {
+            categoryChart.destroy();
+            categoryChart = null;
+          }
+        } else {
+          catEmpty.classList.add('hidden');
+          catCanvas.classList.remove('hidden');
+
+          const grouped = {};
+          expenseTxs.forEach(tx => {
+            grouped[tx.category] = (grouped[tx.category] || 0) + tx.amount;
+          });
+          const entries = Object.entries(grouped).sort((a, b) => b[1] - a[1]);
+          const labels = entries.map(([id]) => getCategoryMeta(id)[state.lang]);
+          const data = entries.map(([, val]) => val);
+          const colors = entries.map(([id]) => getCategoryMeta(id).color);
+
+          if (categoryChart) categoryChart.destroy();
+          categoryChart = new Chart(catCanvas.getContext('2d'), {
+            type: 'doughnut',
+            data: {
+              labels,
+              datasets: [{
+                data,
+                backgroundColor: colors,
+                borderWidth: 2,
+                borderColor: '#ffffff',
+                hoverOffset: 4
+              }]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              cutout: '64%',
+              plugins: {
+                legend: {
+                  position: 'right',
+                  labels: {
+                    boxWidth: 10,
+                    usePointStyle: true,
+                    pointStyle: 'circle',
+                    font: { size: 11, family: 'Inter, Noto Sans TC, sans-serif' },
+                    color: '#475569'
+                  }
+                },
+                tooltip: {
+                  callbacks: {
+                    label: ctx => {
+                      const val = ctx.parsed;
+                      const pct = totalExpense > 0 ? ((val / totalExpense) * 100).toFixed(1) : '0.0';
+                      return ` ${ctx.label}: ${formatCurrency(val)} (${pct}%)`;
+                    }
+                  }
+                }
+              }
+            }
+          });
+        }
+
+        // 2. Daily Trend Bar Chart
+        const trendEmpty = document.getElementById('trend-chart-empty');
+        const trendCanvas = document.getElementById('trend-chart');
+        if (monthTxs.length === 0) {
+          trendEmpty.classList.remove('hidden');
+          trendCanvas.classList.add('hidden');
+          if (trendChart) {
+            trendChart.destroy();
+            trendChart = null;
+          }
+        } else {
+          trendEmpty.classList.add('hidden');
+          trendCanvas.classList.remove('hidden');
+
+          const dayMap = {};
+          monthTxs.forEach(tx => {
+            if (!dayMap[tx.date]) dayMap[tx.date] = { income: 0, expense: 0 };
+            dayMap[tx.date][tx.type] += tx.amount;
+          });
+          const sortedDates = Object.keys(dayMap).sort();
+          const labels = sortedDates.map(d => d.slice(5)); // MM-DD
+          const incData = sortedDates.map(d => dayMap[d].income);
+          const expData = sortedDates.map(d => dayMap[d].expense);
+
+          if (trendChart) trendChart.destroy();
+          trendChart = new Chart(trendCanvas.getContext('2d'), {
+            type: 'bar',
+            data: {
+              labels,
+              datasets: [
+                {
+                  label: I18N[state.lang].income,
+                  data: incData,
+                  backgroundColor: '#10b981',
+                  borderRadius: 6,
+                  maxBarThickness: 20
+                },
+                {
+                  label: I18N[state.lang].expense,
+                  data: expData,
+                  backgroundColor: '#f43f5e',
+                  borderRadius: 6,
+                  maxBarThickness: 20
+                }
+              ]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              scales: {
+                x: {
+                  grid: { display: false },
+                  ticks: { font: { size: 11 }, color: '#64748b' }
+                },
+                y: {
+                  beginAtZero: true,
+                  grid: { color: '#f1f5f9' },
+                  ticks: {
+                    font: { size: 11 },
+                    color: '#64748b',
+                    callback: v => 'HK$' + v
+                  }
+                }
+              },
+              plugins: {
+                legend: {
+                  position: 'top',
+                  align: 'end',
+                  labels: {
+                    boxWidth: 10,
+                    usePointStyle: true,
+                    pointStyle: 'circle',
+                    font: { size: 11 },
+                    color: '#475569'
+                  }
+                },
+                tooltip: {
+                  callbacks: {
+                    label: ctx => ` ${ctx.dataset.label}: ${formatCurrency(ctx.parsed.y)}`
+                  }
+                }
+              }
+            }
+          });
+        }
+      }
+
+      function renderTransactionList(monthTxs) {
+        const t = I18N[state.lang];
+        const q = state.searchQuery.trim().toLowerCase();
+
+        const filtered = monthTxs
+          .filter(tx => {
+            if (state.filterType !== 'all' && tx.type !== state.filterType) return false;
+            if (state.filterCategory !== 'all' && tx.category !== state.filterCategory) return false;
+            if (q) {
+              const catMeta = getCategoryMeta(tx.category);
+              const hay = `${tx.note} ${catMeta.zh} ${catMeta.en} ${getPaymentLabel(tx.paymentMethod)}`.toLowerCase();
+              if (!hay.includes(q)) return false;
+            }
+            return true;
+          })
+          .sort((a, b) => b.date.localeCompare(a.date) || b.id.localeCompare(a.id));
+
+        document.getElementById('history-count-badge').textContent = `${filtered.length}${t.recordsSuffix}`;
+
+        // Update filter type pill active styles
+        document.querySelectorAll('.filter-type-btn').forEach(btn => {
+          const active = btn.dataset.filterType === state.filterType;
+          btn.className = active
+            ? 'filter-type-btn px-3 py-1 rounded-lg text-xs font-semibold bg-white text-slate-900 shadow-xs transition'
+            : 'filter-type-btn px-3 py-1 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition';
+        });
+
+        const listEl = document.getElementById('tx-list');
+        if (filtered.length === 0) {
+          listEl.innerHTML = `
+            <div class="py-12 px-4 text-center">
+              <div class="w-12 h-12 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-3">
+                <i data-lucide="receipt" class="w-6 h-6"></i>
+              </div>
+              <p class="text-sm font-semibold text-slate-700">${t.noTransactions}</p>
+              <p class="text-xs text-slate-400 mt-1">${t.noTransactionsHint}</p>
+            </div>
+          `;
+          lucide.createIcons();
+          return;
+        }
+
+        listEl.innerHTML = filtered.map(tx => {
+          const cat = getCategoryMeta(tx.category);
+          const isExp = tx.type === 'expense';
+          const amountStr = (isExp ? '-' : '+') + formatCurrency(tx.amount);
+          const noteDisplay = tx.note ? escapeHtml(tx.note) : cat[state.lang];
+          return `
+            <div class="px-4 sm:px-5 py-3.5 flex items-center justify-between gap-3 hover:bg-slate-50/80 transition group">
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-10 h-10 rounded-xl flex items-center justify-center shrink-0" style="background-color: ${cat.color}15; color: ${cat.color}">
+                  <i data-lucide="${cat.icon}" class="w-5 h-5"></i>
+                </div>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-2">
+                    <p class="text-sm font-semibold text-slate-900 truncate">${noteDisplay}</p>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-slate-500 mt-0.5">
+                    <span>${cat[state.lang]}</span>
+                    <span>•</span>
+                    <span>${getPaymentLabel(tx.paymentMethod)}</span>
+                    <span>•</span>
+                    <span class="tabular-nums">${tx.date}</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                <span class="text-sm sm:text-base font-bold tabular-nums ${isExp ? 'text-rose-600' : 'text-emerald-600'}">${amountStr}</span>
+                <div class="flex items-center gap-1">
+                  <button type="button" data-edit-id="${tx.id}" class="p-1.5 rounded-lg text-slate-400 hover:text-indigo-600 hover:bg-indigo-50 transition" title="Edit">
+                    <i data-lucide="pencil" class="w-4 h-4"></i>
+                  </button>
+                  <button type="button" data-del-id="${tx.id}" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition" title="Delete">
+                    <i data-lucide="trash-2" class="w-4 h-4"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        lucide.createIcons();
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function renderAll() {
+        renderStaticText();
+        renderFormControls();
+        const monthTxs = getMonthTransactions();
+        renderKPIs(monthTxs);
+        renderCharts(monthTxs);
+        renderTransactionList(monthTxs);
+      }
+
+      function resetForm() {
+        state.editingId = null;
+        document.getElementById('tx-form').reset();
+        document.getElementById('tx-date').value = '2026-12-06';
+        state.formType = 'expense';
+        state.selectedCategory = 'food';
+        renderAll();
+      }
+
+      function exportMonthCSV() {
+        const monthTxs = getMonthTransactions();
+        if (monthTxs.length === 0) {
+          showToast(I18N[state.lang].toastNoExport);
+          return;
+        }
+        const headers = ['Date', 'Type', 'Category', 'Payment Method', 'Amount (HKD)', 'Note'];
+        const rows = monthTxs
+          .slice()
+          .sort((a, b) => a.date.localeCompare(b.date))
+          .map(tx => [
+            tx.date,
+            tx.type,
+            getCategoryMeta(tx.category)[state.lang],
+            getPaymentLabel(tx.paymentMethod),
+            tx.amount.toFixed(2),
+            `"${(tx.note || '').replace(/"/g, '""')}"`
+          ].join(','));
+
+        const csvContent = '\uFEFF' + [headers.join(','), ...rows].join('\n');
+        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `expensebook_${state.month}.csv`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast(I18N[state.lang].toastExported);
+      }
+
+      function setMobileTab(tab) {
+        state.mobileTab = tab;
+        const panels = {
+          overview: document.getElementById('sec-overview'),
+          add: document.getElementById('sec-add'),
+          history: document.getElementById('sec-history'),
+          charts: document.getElementById('sec-charts')
+        };
+        Object.entries(panels).forEach(([key, el]) => {
+          if (!el) return;
+          if (key === tab) {
+            el.classList.remove('hidden');
+            if (key === 'overview' || key === 'charts') {
+              el.classList.add('grid');
+            }
+          } else {
+            el.classList.add('hidden');
+          }
+        });
+        document.querySelectorAll('.mobile-nav-btn').forEach(btn => {
+          const active = btn.dataset.tab === tab;
+          btn.className = active
+            ? 'mobile-nav-btn flex flex-col items-center justify-center gap-1 text-indigo-600 font-semibold transition'
+            : 'mobile-nav-btn flex flex-col items-center justify-center gap-1 text-slate-500 hover:text-slate-800 font-medium transition';
+        });
+        if (tab === 'charts') {
+          renderCharts(getMonthTransactions());
+        }
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function initPWAManifest() {
+        try {
+          const iconHref = document.getElementById('pwa-icon').getAttribute('href');
+          const manifest = {
+            name: '記賬管家 | ExpenseBook',
+            short_name: '記賬管家',
+            start_url: '.',
+            display: 'standalone',
+            background_color: '#f8fafc',
+            theme_color: '#4f46e5',
+            icons: [
+              { src: iconHref, sizes: '192x192', type: 'image/svg+xml', purpose: 'any maskable' },
+              { src: iconHref, sizes: '512x512', type: 'image/svg+xml', purpose: 'any maskable' }
+            ]
+          };
+          const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
+          document.getElementById('pwa-manifest').setAttribute('href', URL.createObjectURL(blob));
+        } catch (e) {
+          // Ignore in restricted environments
+        }
+      }
+
+      // Event Listeners
+      function bindEvents() {
+        document.getElementById('prev-month-btn').addEventListener('click', () => {
+          state.month = shiftMonth(state.month, -1);
+          renderAll();
+        });
+
+        document.getElementById('next-month-btn').addEventListener('click', () => {
+          state.month = shiftMonth(state.month, 1);
+          renderAll();
+        });
+
+        document.getElementById('lang-toggle-btn').addEventListener('click', () => {
+          state.lang = state.lang === 'zh' ? 'en' : 'zh';
+          saveState();
+          renderAll();
+        });
+
+        document.getElementById('export-csv-btn').addEventListener('click', exportMonthCSV);
+        document.getElementById('export-csv-mobile-btn').addEventListener('click', exportMonthCSV);
+
+        document.getElementById('type-expense-btn').addEventListener('click', () => {
+          state.formType = 'expense';
+          renderFormControls();
+        });
+
+        document.getElementById('type-income-btn').addEventListener('click', () => {
+          state.formType = 'income';
+          renderFormControls();
+        });
+
+        document.getElementById('category-grid').addEventListener('click', e => {
+          const btn = e.target.closest('.cat-chip');
+          if (!btn) return;
+          state.selectedCategory = btn.dataset.cat;
+          renderFormControls();
+        });
+
+        document.getElementById('cancel-edit-btn').addEventListener('click', () => {
+          resetForm();
+        });
+
+        document.getElementById('tx-form').addEventListener('submit', e => {
+          e.preventDefault();
+          const amount = parseFloat(document.getElementById('tx-amount').value);
+          if (isNaN(amount) || amount <= 0) return;
+          const date = document.getElementById('tx-date').value || '2026-12-06';
+          const paymentMethod = document.getElementById('tx-payment').value;
+          const note = document.getElementById('tx-note').value.trim();
+
+          if (state.editingId) {
+            const idx = state.transactions.findIndex(tx => tx.id === state.editingId);
+            if (idx !== -1) {
+              state.transactions[idx] = {
+                ...state.transactions[idx],
+                type: state.formType,
+                amount,
+                category: state.selectedCategory,
+                paymentMethod,
+                date,
+                note
+              };
+            }
+            showToast(I18N[state.lang].toastUpdated);
+          } else {
+            state.transactions.push({
+              id: 'tx_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
+              type: state.formType,
+              amount,
+              category: state.selectedCategory,
+              paymentMethod,
+              date,
+              note
+            });
+            showToast(I18N[state.lang].toastAdded);
+          }
+
+          state.month = date.slice(0, 7);
+          saveState();
+          resetForm();
+          if (window.innerWidth < 1024) setMobileTab('history');
+        });
+
+        // Transaction list delegation (edit / delete)
+        document.getElementById('tx-list').addEventListener('click', e => {
+          const editBtn = e.target.closest('[data-edit-id]');
+          if (editBtn) {
+            const tx = state.transactions.find(item => item.id === editBtn.dataset.editId);
+            if (!tx) return;
+            state.editingId = tx.id;
+            state.formType = tx.type;
+            state.selectedCategory = tx.category;
+            document.getElementById('tx-amount').value = tx.amount;
+            document.getElementById('tx-date').value = tx.date;
+            document.getElementById('tx-note').value = tx.note;
+            renderAll();
+            document.getElementById('tx-payment').value = tx.paymentMethod;
+            if (window.innerWidth < 1024) setMobileTab('add');
+            document.getElementById('tx-amount').focus();
+            return;
+          }
+
+          const delBtn = e.target.closest('[data-del-id]');
+          if (delBtn) {
+            const id = delBtn.dataset.delId;
+            state.transactions = state.transactions.filter(item => item.id !== id);
+            if (state.editingId === id) {
+              state.editingId = null;
+            }
+            saveState();
+            renderAll();
+            showToast(I18N[state.lang].toastDeleted);
+          }
+        });
+
+        // Filters
+        document.getElementById('filter-search').addEventListener('input', e => {
+          state.searchQuery = e.target.value;
+          renderTransactionList(getMonthTransactions());
+        });
+
+        document.querySelectorAll('.filter-type-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.filterType = btn.dataset.filterType;
+            renderTransactionList(getMonthTransactions());
+          });
+        });
+
+        document.getElementById('filter-category').addEventListener('change', e => {
+          state.filterCategory = e.target.value;
+          renderTransactionList(getMonthTransactions());
+        });
+
+        // Budget Modal
+        const budgetModal = document.getElementById('budget-modal');
+        document.getElementById('edit-budget-btn').addEventListener('click', () => {
+          document.getElementById('budget-input').value = state.budget;
+          budgetModal.classList.remove('hidden');
+          document.getElementById('budget-input').focus();
+        });
+        document.getElementById('budget-cancel-btn').addEventListener('click', () => {
+          budgetModal.classList.add('hidden');
+        });
+        document.getElementById('budget-form').addEventListener('submit', e => {
+          e.preventDefault();
+          const val = parseFloat(document.getElementById('budget-input').value);
+          if (!isNaN(val) && val > 0) {
+            state.budget = Math.round(val);
+            saveState();
+            renderKPIs(getMonthTransactions());
+            showToast(I18N[state.lang].toastBudgetSaved);
+          }
+          budgetModal.classList.add('hidden');
+        });
+
+        // Confirm Clear Modal
+        const confirmModal = document.getElementById('confirm-modal');
+        document.getElementById('clear-all-btn').addEventListener('click', () => {
+          confirmModal.classList.remove('hidden');
+        });
+        document.getElementById('confirm-cancel-btn').addEventListener('click', () => {
+          confirmModal.classList.add('hidden');
+        });
+        document.querySelectorAll('.mobile-nav-btn').forEach(btn => {
+          btn.addEventListener('click', () => setMobileTab(btn.dataset.tab));
+        });
+
+        const pwaModal = document.getElementById('pwa-modal');
+        document.getElementById('install-pwa-btn').addEventListener('click', () => {
+          pwaModal.classList.remove('hidden');
+        });
+        document.getElementById('pwa-close-btn').addEventListener('click', () => {
+          pwaModal.classList.add('hidden');
+        });
+        document.getElementById('pwa-close-x').addEventListener('click', () => {
+          pwaModal.classList.add('hidden');
+        });
+        document.getElementById('pwa-download-html-btn').addEventListener('click', () => {
+          const html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+          const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement('a');
+          a.href = url;
+          a.download = 'expense_tracker.html';
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          URL.revokeObjectURL(url);
+          showToast(I18N[state.lang].toastHtmlDownloaded);
+        });
+
+        document.getElementById('confirm-ok-btn').addEventListener('click', () => {
+          state.transactions = [];
+          state.editingId = null;
+          saveState();
+          renderAll();
+          confirmModal.classList.add('hidden');
+          showToast(I18N[state.lang].toastCleared);
+        });
+      }
+
+      // Init
+      initPWAManifest();
+      loadState();
+      document.getElementById('tx-date').value = '2026-12-06';
+      bindEvents();
+      renderAll();
+    })();
+  </script>
+
+</body></html>
